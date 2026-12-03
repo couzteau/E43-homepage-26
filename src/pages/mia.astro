@@ -8,7 +8,7 @@ import spiralStaircase from '../assets/tourist/SpiralStaircase.jpg';
 import tower from '../assets/tourist/Tower.jpg';
 import artSpan from '../assets/tourist/ArtSpan.jpg';
 import door from '../assets/tourist/Door.jpg';
-import holymoly from '../assets/tourist/holymoly.jpeg';
+import holymolyFlyer from '../assets/tourist/holymoly-flyer.png';
 ---
 
 <TouristLayout
@@ -49,6 +49,20 @@ import holymoly from '../assets/tourist/holymoly.jpeg';
     </div>
   </section>
 
+  <!-- HOLY MOLY CHRISTMAS MARKET -->
+  <section class="section section-hero-bg text-center">
+    <div class="container">
+      <h2 class="section-title">Holy Moly is happening Dec 13.</h2>
+      <div class="holymoly-photo" data-lightbox>
+        <Image src={holymolyFlyer} alt="Holy Moly Holiday Market flyer — December 13th, 11am to 4pm, 724 Brazil Ave, free entry" widths={[400, 800, 1200]} sizes="(max-width: 640px) 100vw, 600px" loading="eager" />
+      </div>
+      <p class="holymoly-body">Every year we transform the firehouse into San Francisco's most unexpected holiday market. Local artists, handmade goods, live music, and neighbors spilling out onto Brazil Ave.</p>
+      <p class="holymoly-pull">Last year we had lines around the block.</p>
+      <p class="holymoly-date">Sunday, December 13 · 11 AM – 4 PM</p>
+      <a href="#signup" class="btn holymoly-btn">Get on the list &rarr;</a>
+    </div>
+  </section>
+
   <!-- INSIDE THE FIREHOUSE -->
   <section class="section section-hero-flipped">
     <div class="container">
@@ -85,21 +99,6 @@ import holymoly from '../assets/tourist/holymoly.jpeg';
         </figure>
       </div>
       <p class="gallery-cats-link"><a href="/cats">Meet Fat Louie's cousins &rarr;</a></p>
-    </div>
-  </section>
-
-  <!-- HOLY MOLY CHRISTMAS MARKET -->
-  <section class="section section-hero-bg text-center">
-    <div class="container">
-      <h2 class="section-title">Come back in December.</h2>
-      <div class="holymoly-photo" data-lightbox>
-        <Image src={holymoly} alt="Holy Moly Christmas Market 2025 — view from above" widths={[400, 800, 1200]} sizes="(max-width: 640px) 100vw, 90vw" loading="lazy" />
-        <p class="photo-caption">Holy Moly Christmas Market 2025 — view from above.</p>
-      </div>
-      <p class="holymoly-body">Every year we transform the firehouse into San Francisco's most unexpected holiday market. Local artists, handmade goods, live music, and neighbors spilling out onto Brazil Ave.</p>
-      <p class="holymoly-pull">Last year we had lines around the block.</p>
-      <p class="holymoly-date">Sunday, December 13 · 11 AM – 4 PM</p>
-      <a href="#signup" class="btn holymoly-btn">Get on the list &rarr;</a>
     </div>
   </section>
 
@@ -494,7 +493,8 @@ import holymoly from '../assets/tourist/holymoly.jpeg';
 
   /* ── HOLY MOLY ── */
   .holymoly-photo {
-    margin-bottom: var(--spacing-xl);
+    max-width: 600px;
+    margin: 0 auto var(--spacing-xl);
     cursor: pointer;
   }
 
