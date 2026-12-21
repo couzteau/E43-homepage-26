@@ -8,7 +8,7 @@ import spiralStaircase from '../assets/tourist/SpiralStaircase.jpg';
 import tower from '../assets/tourist/Tower.jpg';
 import artSpan from '../assets/tourist/ArtSpan.jpg';
 import door from '../assets/tourist/Door.jpg';
-import holymolyFlyer from '../assets/tourist/HolyMolyPocket.png';
+import holymoly from '../assets/tourist/holymoly.jpeg';
 ---
 
 <TouristLayout
@@ -49,15 +49,21 @@ import holymolyFlyer from '../assets/tourist/HolyMolyPocket.png';
     </div>
   </section>
 
-  <!-- HOLY MOLY CHRISTMAS MARKET -->
+  <!-- HOLY MOLY THANK YOU -->
   <section class="section section-hero-bg text-center">
     <div class="container">
-      <h2 class="section-title">Mini Moly is happening Dec 19.</h2>
+      <h2 class="section-title">Thank you for coming.</h2>
       <div class="holymoly-photo" data-lightbox>
-        <Image src={holymolyFlyer} alt="Holy Moly Holiday Market, The Pocket Edition flyer — December 19th, 1pm to 6pm, 724 Brazil Ave, free entry" widths={[400, 800, 1200]} sizes="(max-width: 640px) 100vw, 600px" loading="eager" />
+        <Image src={holymoly} alt="Holy Moly Christmas Market 2025 — view from above" widths={[400, 800, 1200]} sizes="(max-width: 640px) 100vw, 600px" loading="eager" />
+        <p class="photo-caption">Holy Moly Christmas Market 2025 — view from above.</p>
       </div>
-      <p class="holymoly-date">Saturday, December 19 · 1 – 6 PM</p>
-      <a href="#signup" class="btn holymoly-btn">Get on the list &rarr;</a>
+      <p class="holymoly-body">Holy Moly and Mini Moly are done for this year. Thank you to everyone who came out, shopped, and stayed for a coffee.</p>
+      <p class="holymoly-pull">We raised about $600 for <a href="https://www.doctorswithoutborders.org" target="_blank" rel="noopener noreferrer">Doctors Without Borders</a>.</p>
+      <p class="holymoly-body">All of it came from tips for coffee and screenprinting. You did that.</p>
+      <p class="holymoly-body">We still have a few prints and canvases for sale in our Etsy shop.</p>
+      <a href="https://www.etsy.com/shop/Engine43ArtStore" class="btn holymoly-btn" target="_blank" rel="noopener noreferrer">Visit the shop &rarr;</a>
+      <p class="holymoly-body holymoly-next">More mini molies are coming, plus art and music events. Sign up to stay in the loop.</p>
+      <a href="#signup" class="btn btn-outline holymoly-btn">Get on the list &rarr;</a>
     </div>
   </section>
 
@@ -121,7 +127,7 @@ import holymolyFlyer from '../assets/tourist/HolyMolyPocket.png';
     <div class="container">
       <ButtondownSignup
         heading="Stay connected."
-        description="Be the first to know when Holy Moly tickets drop. Get updates on art markets, events, and what's happening at the firehouse. We send a few emails a year — only when it matters."
+        description="Be the first to know about mini molies, art markets, music nights, and what's happening at the firehouse. We send a few emails a year — only when it matters."
         buttonText="Sign me up"
       />
     </div>
@@ -529,23 +535,12 @@ import holymolyFlyer from '../assets/tourist/HolyMolyPocket.png';
     opacity: 0.9;
   }
 
-  .holymoly-date {
-    font-family: var(--font-ui);
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    font-size: 1.5rem;
-    opacity: 0.9;
-    margin-bottom: var(--spacing-lg);
-  }
-
-  @media (max-width: 640px) {
-    .holymoly-date {
-      font-size: 1.1rem;
-    }
-  }
-
   .holymoly-btn {
     margin-top: var(--spacing-sm);
+  }
+
+  .holymoly-next {
+    margin-top: var(--spacing-xl);
   }
 
   /* ── CTA PAIR ── */
